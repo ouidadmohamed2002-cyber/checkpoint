@@ -4,12 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>my portfolio page </title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.google.com/specimen/Roboto?categoryFilters=Sans+Serif:%2FSans%2FNeo+Grotesque" rel="stylesheet">
 </head>
 <body>
     <!-- nav bar -->
-    <header>
+    <header class="navbar">
         <nav>
             <ul>
+            <li><a href=""><img src="https://cdn-icons-png.flaticon.com/128/763/763789.png" alt=""
+                width="55"></a></li>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#work">Work</a></li>
@@ -19,44 +23,52 @@
         </nav>
     </header>
     
-    <section id="About">
-        <h3>About me </h3>
-        <audio controls>
+    <section id="About" class="section About">
+        <h3 class="substitle">About me </h3>
+        <img src="https://cdn-icons-png.flaticon.com/128/1391/1391367.png" alt=""
+        width="70" class="about icon">
+        <audio controls class="audio">
            <source src="myaudio.mp3" type="audio/mp3">
         Your browser does not support the audio element.
         </audio>
-        <h4> ouidad rochdi</h4>
-        <p>graduated from the higher school of technology,I'm currently completing a training program in web developement.im passionate about learning and improving.</p>
+        <h4 class="name"> Ouidad Rochdi</h4>
         <li>passionate</li>
         <li>creative</li>
         <li>ambitious</li>
     </section>
-    <section id="Work">
-        <h3>my work</h3>
+    <section id="Work" class="section work">
+        <img src="https://cdn-icons-png.flaticon.com/128/14934/14934954.png" alt=""
+        width="60">
+        <h3 class="substitle">my work</h3>
         <li>learned the basics of html and css</li>
         <li>gained the ability to create and design simple srtuctured wesites</li>
         <li>understand how to apply styling techiques to make sites visually appealing and responsive</li>
     </section>
-    <section id="Resume">
-        <h3>my resume</h3>
-        <h5>my personal informal and career and my goals</h5>
-        <p>my name ouidad rochdi,Completed Baccalaureate in Economic Sciences , I Earned a Diploma in Management Techniques, I gained skills in organization and business analysis.
+    <section id="Resume" class="section resume">
+        <h3 class="substitle">my resume</h3>
+        <img src="https://cdn-icons-png.flaticon.com/128/15675/15675275.png" alt=""
+        width="100">
+        <p class="description">my name ouidad rochdi,Completed Baccalaureate in Economic Sciences , I Earned a Diploma in Management Techniques, I gained skills in organization and business analysis.
             Currently training in Web Development to build technical expertise.
             my Goals are  to  Complete my training and continue advancing toward a professional career in the field.</p>
     </section>
-    <section id="contact">
-        <h3>contact me</h3>
+    <section id="contact" class="section contact">
+        <h3 class="substitle">contact me</h3>
+        <img src="https://cdn-icons-png.flaticon.com/128/3771/3771436.png" alt=""
+        width="70">
         <form>
             <label for="fname">First name:</label><br>
            <input type="text" id="fname" name="fname"><br>
            <label for="lname">Last name:</label><br>
            <input type="text" id="lname" name="lname">
-           <input type="button" value="submit">
+           <input type="button" value="submit" class="submit">
         </form>
     </section>
     <!--footer-->
     <footer>
         <p>2025 my portfolio_all rights reserved.</p>
+        <img src="https://cdn-icons-png.flaticon.com/128/3891/3891172.png" alt=""
+        width="50">
     
     </footer>
 </body>

@@ -1,0 +1,122 @@
+body{
+    font-family:'Roboto',sans-serif;
+    color: rgb(79, 81, 83);
+    background-image: url(https://i.pinimg.com/1200x/fd/12/16/fd1216283f7a8ef214ca1e4abbd73ddb.jpg);
+    border: 3px rgba(70, 12, 12, 0.507) solid ;
+    margin: 50px;
+        ul{
+            display:flex;
+            justify-content: space-around;
+            align-items: center;
+            list-style: none;
+        }
+        }
+a{
+    text-decoration: none;
+    color: rgb(158, 150, 150);
+}
+.section.About{
+    border: dotted 1px rgb(230, 220, 226);
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    li{
+        color: rgb(194, 39, 155);
+        font-size:20px ;
+        border:solid 1px rgb(45, 136, 189);
+        background-color: rgb(216, 131, 180);
+        border-radius: 40px;
+        padding: 2%;
+    }
+}
+
+.about.icon{
+    margin-left:70%;
+}
+.audio{
+    width: 200px;
+    border-radius: 50%;
+}
+.name{
+    color: rgb(19, 17, 17);
+    font-size: 50px;
+    border: solid 1px rgba(145, 140, 140, 0.349);
+    border-radius: 5px;
+}
+.substitle{
+    font-size:20px;;
+    color: rgba(100, 9, 55, 0.986);
+    
+}
+.description{
+    font: size 10px;
+    word-spacing: 10px;
+    border: 1px solid rgb(146, 43, 60);
+    border-radius: 8px;
+    padding: 10px;
+}
+.section.work{
+    border: dotted 1px rgb(192, 173, 176);
+    margin: 20px;
+    list-style: none;
+    padding: 20px;
+    flex-direction:row;
+    align-items: center;
+    display: flex;
+    gap: 200px;
+    li{
+        word-spacing: 10px;
+        color: rgb(209, 65, 166);
+    }
+}
+.section.resume{
+    border: dotted 1px rgb(192, 173, 176);
+    margin: 20px;
+    list-style: none;
+    padding: 20px;
+    flex-direction:row;
+    align-items: center;
+    display: flex;
+    gap: 200px;
+}
+.section.contact{
+    flex-direction:row;
+    justify-content: space-around;
+    align-items:center;
+    display: flex;
+    border: dotted 1px rgb(192, 173, 176);
+    margin: 20px;
+    padding: 20px;
+
+}
+form{
+    font-size: 10px;
+    color: rgb(124, 15, 75);
+    border-radius: 10px;
+    .submit{
+        background-color: rgb(161, 79, 134);
+        color: beige;
+        padding: 8px;
+        border-radius: 10px;
+    }
+
+}
+.submit:hover{
+    background-color: rgb(34, 2, 2);
+}
+.description:hover{
+    background-color:rgb(161, 79, 134);
+}
+.navbar:hover{
+    background-color:rgb(161, 79, 134);
+}
+.navbar{
+    background-color: pink;
+}
+footer{
+    font-size: 10px;
+    color: grey;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
